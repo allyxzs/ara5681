@@ -1,0 +1,10 @@
+name: ara5681
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Heat, Sun & Hydration Organizer — heat, sun & hydration organizer with cards, collections, records and shared responsibilities (ARA 5681, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5681:
+    main: src/main.cr
