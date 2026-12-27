@@ -1,0 +1,33 @@
+{
+ "n": 5681,
+ "name": "Heat, Sun & Hydration Organizer",
+ "function": "heat, sun & hydration organizer with cards, collections, records and shared responsibilities",
+ "palette": "#ffadad",
+ "layout": "kit",
+ "port": 56810,
+ "defaults": [
+  28.0,
+  7.0,
+  2.0,
+  7.0
+ ],
+ "result": [
+  21.0,
+  3.0,
+  21.0,
+  25.0
+ ],
+ "inputs": [
+  "Items to organize (heat and hydration habits)",
+  "Already organized",
+  "Organized per week",
+  "Weeks available"
+ ],
+ "outputs": [
+  "Still to organize",
+  "Needed per week",
+  "Projected organized",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"52\" r=\"18\" fill=\"none\" stroke=\"#ffadad\" stroke-width=\"6\"/><path d=\"M60 16 v10 M60 78 v10 M24 52 h10 M86 52 h10 M34 26 l7 7 M79 71 l7 7 M86 26 l-7 7 M41 71 l-7 7\" stroke=\"#ffadad\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M34 106 h52\" stroke=\"#ffadad\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
